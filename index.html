@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KSU Reading Circle — Bridging Barriers (21 Dec 2026)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="deck-wrapper">
+    <header class="deck-header">
+      <div class="deck-meta">
+        <span class="deck-badge">KSU · Scientific Research Committee</span>
+        <span class="deck-sub">English Language Skills Dept. · 21 Dec 2026 · Eltayeb Ali Mohamed</span>
+      </div>
+
+      <div class="deck-controls">
+        <label for="deck-select" class="deck-select-label">Deck:</label>
+        <select id="deck-select" class="deck-select">
+          <option value="data5.json" selected>Bridging Barriers (Badri et al., 2026)</option>
+         
+        </select>
+        <span id="slide-counter" class="slide-counter">Slide 1 / 15</span>
+      </div>
+    </header>
+
+    <main id="slide-stage" class="slide-stage" aria-live="polite">
+      <div class="slide-top">
+        <div class="slide-title-row">
+          <h1 id="slide-title" class="slide-title">Loading slide...</h1>
+          <span id="slide-phase" class="phase-badge" hidden></span>
+        </div>
+        <div id="keyword-box" class="keyword-box">
+          <span id="keyword-term" class="keyword-term"></span>
+          <span id="keyword-def" class="keyword-def"></span>
+        </div>
+      </div>
+
+      <div class="slide-body">
+        <div class="slide-main-col">
+          <ul id="slide-bullets" class="slide-bullets"></ul>
+
+          <section class="qa-section">
+            <div class="question-header">
+              <p class="question-label">Reading Circle Prompt / Question</p>
+              <span id="core-prompt-badge" class="core-badge" hidden>★ Core Discussion Prompt</span>
+            </div>
+            <p id="slide-question" class="slide-question"></p>
+
+            <details id="answer-details" class="answer-details">
+              <summary>Show / Hide Facilitator Notes &amp; Model Answer</summary>
+              <div class="answer-inner">
+                <p id="slide-answer" class="slide-answer"></p>
+                <p id="slide-refer" class="slide-refer"></p>
+              </div>
+            </details>
+          </section>
+        </div>
+
+        <aside id="image-col" class="slide-image-col" hidden>
+          <div class="image-frame">
+            <img id="slide-image" src="" alt="" />
+            <p id="image-caption" class="image-caption"></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="deck-footer">
+      <button id="prev-btn" class="nav-btn" type="button">← Previous</button>
+
+      <div class="jump-group">
+        <label for="jump-input" class="jump-label">Go to:</label>
+        <input
+          id="jump-input"
+          class="jump-input"
+          type="number"
+          min="1"
+          max="15"
+          placeholder="#"
+          aria-label="Slide number"
+        />
+        <button id="jump-btn" class="nav-btn jump-btn" type="button">Go</button>
+        <span id="jump-status" class="jump-status" role="status" aria-live="polite"></span>
+      </div>
+
+      <div id="progress-track" class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <button id="next-btn" class="nav-btn nav-btn-primary" type="button">Next →</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
